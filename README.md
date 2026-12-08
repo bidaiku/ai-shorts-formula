@@ -13,3 +13,10 @@ python3 main.py
 ```
 
 It writes the entry line to `/output/entry.txt` and prints it.
+
+## Idea
+
+AI shorts fail when the face drifts, the hook arrives late, or the
+viewer watches muted with nothing to read. Lock one face and room for
+continuity, show the result in the first second, caption every spoken
+word, and end on the opening frame so the replay loops seamlessly.
